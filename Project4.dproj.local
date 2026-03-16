@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/03/13 06:22:52.000.638,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\Unit4.pas</Transaction>
+    <Transaction>2026/03/13 06:23:39.000.093,C:\Users\giova\Documents\Embarcadero\Studio\Projects\Unit4.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit4.pas</Transaction>
+    <Transaction>2026/03/13 06:23:39.000.093,C:\Users\giova\Documents\Embarcadero\Studio\Projects\Unit4.dfm=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit4.dfm</Transaction>
+    <Transaction>2026/03/13 06:23:42.000.132,C:\Users\giova\Documents\Embarcadero\Studio\Projects\Project4.dproj=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Project4.dproj</Transaction>
+    <Transaction>2026/03/13 06:57:58.000.795,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/13 07:01:24.000.102,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/13 07:01:54.000.611,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.dfm=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UDmDados.dfm</Transaction>
+    <Transaction>2026/03/13 07:01:54.000.611,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UDmDados.pas</Transaction>
+    <Transaction>2026/03/13 07:28:44.000.747,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/13 07:29:02.000.860,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Model.Cliente.pas</Transaction>
+    <Transaction>2026/03/15 09:51:10.857,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 09:51:49.528,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UFormCadastroCliente.dfm=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.dfm</Transaction>
+    <Transaction>2026/03/15 09:51:49.528,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UFormCadastroCliente.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 12:06:06.943,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 12:06:23.426,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Model.Pedido.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:48:08.526,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:48:20.598,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Model.Produto.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:48:47.014,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:49:08.499,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UFormCadastroProduto.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:49:08.499,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UFormCadastroProduto.dfm=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.dfm</Transaction>
+    <Transaction>2026/03/15 16:59:31.809,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:59:42.664,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UFormLancamentoPedido.pas=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.pas</Transaction>
+    <Transaction>2026/03/15 16:59:42.664,C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\UFormLancamentoPedido.dfm=C:\Users\giova\Documents\Embarcadero\Studio\Projects\projFinal\Unit1.dfm</Transaction>
+  </Transactions>  <ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="Model.Cliente.pas"/>
+    <File Path="UDmDados.pas"/>
+    <File Path="UDmDados.dfm"/>
+    <File Path="UFormCadastroCliente.pas"/>
+    <File Path="UFormCadastroCliente.dfm"/>
+    <File Path="Unit4.pas"/>
+    <File Path="Unit4.dfm"/>
+    <File Path="Model.Pedido.pas"/>
+    <File Path="Model.Produto.pas"/>
+    <File Path="UFormCadastroProduto.pas"/>
+    <File Path="UFormCadastroProduto.dfm"/>
+    <File Path="UFormLancamentoPedido.pas"/>
+    <File Path="UFormLancamentoPedido.dfm"/>
+  </ProjectSortOrder>
+</BorlandProject>
